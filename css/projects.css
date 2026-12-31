@@ -87,6 +87,14 @@
   border-radius: 15px;
 }
 
+.project-placeholder {
+  background-color: var(--card);
+}
+
+.project-technologies {
+  font-size: 0.875rem;
+}
+
 .hover-video {
   position: absolute;
   inset: 0;
@@ -136,7 +144,7 @@
   letter-spacing: normal;
 }
 
-.project-btn-with-note:focus-visible {
+.project-btn:focus-visible {
   opacity: 1;
   color: var(--accent);
 }
@@ -149,6 +157,10 @@
   height: 100%;
   object-fit: cover;
   max-width: none;
+}
+
+.project-placeholder img {
+  object-fit: contain;
 }
 
 .projects-video:hover .project-btn,
